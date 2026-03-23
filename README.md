@@ -9,7 +9,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Status](https://img.shields.io/badge/status-in%20development-orange)](#status)
 
-[Website](https://api-hub.ai) · [Documentation](https://docs.api-hub.ai) · [API Reference](https://api-hub.ai/docs)
+[Website](https://www.api-hub.ai) · [API Reference](https://docs.api-hub.ai)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ## Overview
 
-**api-hub-ai** is the official Python SDK for [API Hub AI](https://api-hub.ai) — a unified API gateway that gives you access to **100+ AI models** from leading providers through a single, consistent interface.
+**api-hub-ai** is the official Python SDK for [API Hub AI](https://www.api-hub.ai) — a unified API gateway that gives you access to **100+ AI models** from leading providers through a single, consistent interface.
 
 Stop juggling multiple API keys, SDKs, and provider-specific quirks. Write your integration once and switch between OpenAI, Anthropic, Google, and dozens of other providers with a single line of code.
 
@@ -77,7 +77,7 @@ pip install api-hub-ai
 
 > **This SDK is under active development and will be released in Q2 2026.**
 >
-> We are building the Python SDK alongside the [API Hub AI](https://api-hub.ai) platform. Star this repo or join the waitlist at [api-hub.ai](https://api-hub.ai) to get notified when it ships.
+> We are building the Python SDK alongside the [API Hub AI](https://www.api-hub.ai) platform. Star this repo to get notified when it ships.
 
 ## Requirements
 
@@ -94,5 +94,5 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 ---
 
 <div align="center">
-  <strong>Built by the <a href="https://api-hub.ai">API Hub AI</a> team.</strong>
+  <strong>Built by the <a href="https://www.api-hub.ai">API Hub AI</a> team.</strong>
 </div>
